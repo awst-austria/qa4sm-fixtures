@@ -1490,15 +1490,15 @@
             "pretty_name": "20260518 global extended",
             "help_text": "ISMN with extended near real-time network coverage (with FRM QIs). ",
             "time_range_start": "",
-            "time_range_end": "2026-12-02",
+            "time_range_end": "2026-12-09",
             "geographical_range": null,
             "filters": [
-                1,
-                2,
                 18,
                 24,
-                43,
-                59
+                1,
+                2,
+                59,
+                43
             ],
             "variables": [
                 4
