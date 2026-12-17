@@ -622,7 +622,7 @@
             "pretty_name": "v700",
             "help_text": "SMOS L2-SM (ESA)",
             "time_range_start": "2010-07-01",
-            "time_range_end": "2026-12-08",
+            "time_range_end": "2026-12-15",
             "geographical_range": null,
             "filters": [
                 35,
