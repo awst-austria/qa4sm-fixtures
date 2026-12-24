@@ -1153,14 +1153,14 @@
             "pretty_name": "v9 AM/descending+PM/ascending",
             "help_text": "-",
             "time_range_start": "2015-03-31",
-            "time_range_end": "2026-12-15",
+            "time_range_end": "2026-12-22",
             "geographical_range": null,
             "filters": [
                 1,
+                50,
                 47,
                 48,
-                49,
-                50
+                49
             ],
             "variables": [
                 2
